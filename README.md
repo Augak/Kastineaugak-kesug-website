@@ -1,68 +1,60 @@
-# Kastineaugak-kesug-website
-Kastine Augak Website
+# Kastine Augak — Website
 
-The official personal and professional website of Kastine Augak, covering technology, innovation, digital media, research, publishing, and creative projects.
+Source repository for the Kastine Augak website hosted at [kastineaugak.kesug.com](https://kastineaugak.kesug.com/).
 
-🌐 Live website: https://kastineaugak.kesug.com/
+## Purpose
 
-About
+The site is the public home for Kastine Augak's professional profile, technology and innovation work, research, publishing, projects, articles and digital media.
 
-Kastine Augak is a technology enthusiast, innovator, researcher, and digital creator. This website brings together professional information, publications, projects, ideas, and digital content in one accessible platform.
+## Project details
 
-Website goals
+- **Repository:** [Augak/Kastineaugak-kesug-website](https://github.com/Augak/Kastineaugak-kesug-website)
+- **Live host:** InfinityFree
+- **Public URL:** https://kastineaugak.kesug.com/
+- **Maintainer:** Kastine Augak
+- **Deployment model:** source maintained in GitHub; hosting files are deployed to the InfinityFree web root (`htdocs`).
 
-- Present Kastine Augak's biography, work, and interests.
-- Showcase technology and innovation projects.
-- Publish articles, research, and digital media.
-- Provide links to social media and other online platforms.
-- Make information accessible across mobile phones, tablets, and computers.
-- Deliver a fast, responsive, and search-engine-friendly experience.
+## Development principles
 
-Main features
+Changes should preserve the site's existing content and working URLs while improving clarity, mobile usability, accessibility, performance and search discoverability.
 
-- Responsive, mobile-first design.
-- Professional biography and portfolio.
-- Projects and publications.
-- Blog and digital content.
-- Social media links and contact information.
-- Search-engine optimization (SEO).
-- Accessibility and performance improvements.
+- Design for phones and affordable Android hardware first.
+- Keep pages lightweight and usable on slower connections.
+- Use semantic HTML, keyboard-visible focus and meaningful image alternatives.
+- Keep navigation and page structure consistent.
+- Use canonical URLs, descriptive page titles and accurate structured data.
+- Do not add decorative controls that do not perform a real action.
+- Do not publish credentials, private contact data or user-submitted information.
 
-Hosting
+## Local review
 
-This project is hosted on InfinityFree.
+This repository does not currently document a package-based build process. Review the existing source files before introducing a framework, build system or new runtime dependency. For a static HTML/CSS/JavaScript site, a local static server is sufficient; PHP pages, if added later, must be tested with a PHP-capable local server.
 
-The website's source code is maintained in this GitHub repository. Deployment automation through GitHub Actions and FTP will be configured separately.
+## Deployment
 
-Development
+The production site is hosted on InfinityFree. The repository README does not establish an automated deployment workflow, so a Git push alone must not be treated as a production deployment.
 
-The project will prioritize:
+For a manual deployment:
 
-- Clean, maintainable code.
-- Lightweight pages and optimized assets.
-- Compatibility with older Android devices and slower connections.
-- Accessibility, including screen-reader support.
-- Secure handling of credentials and private configuration.
-- Reliable functionality rather than decorative or non-functional features.
+1. Review and test the changed files locally.
+2. Back up the current hosting files before replacing them.
+3. Upload the intended site files to the hosting account's `htdocs` directory.
+4. Keep credentials outside the repository. If FTP deployment is automated later, store credentials only in GitHub Actions secrets.
+5. Open the live site on a phone and desktop and verify the changed pages, navigation, forms and assets.
 
-Deployment
+Do not configure a second host to replace the existing production site without an explicit migration decision.
 
-Deployment will use InfinityFree FTP through GitHub Actions once the hosting connection has been configured.
+## Security and privacy
 
-FTP credentials must be stored securely in GitHub repository secrets. Never commit passwords, API keys, or other private credentials to this repository.
+- Never commit passwords, FTP credentials, API keys, private keys or database credentials.
+- Keep any future server-side secrets out of browser-delivered JavaScript.
+- Request camera, location or other sensitive browser permissions only when a user starts a feature that needs them.
+- Explain any data collection before enabling it.
 
-Repository
+## Status and limitations
 
-Repository: "Augak/kastineaugak-kesug-website"
+This repository is the source of the InfinityFree-hosted website. A successful GitHub commit does not prove that the live host has been updated. Production readiness requires a successful upload and a real-browser check of the deployed site.
 
-Live website: https://kastineaugak.kesug.com/
+## Maintainer
 
-Maintainer
-
-Kastine Augak
-
-Technology · Innovation · Digital Media · Research
-
----
-
-© Kastine Augak. All rights reserved.
+**Kastine Augak** — Technology, Innovation & Digital Media.
