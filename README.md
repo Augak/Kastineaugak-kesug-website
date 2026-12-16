@@ -1,4 +1,6 @@
-# Kastine Augak — Website
+<p align='center'><img src='docs/brand/banner.svg' alt='Technology & creative profile banner' width='100%'></p>
+<p align='center'><img src='docs/brand/mark.svg' alt='Technology & creative profile mark' width='52'></p>
+
 
 Source repository for the Kastine Augak website hosted at [kastineaugak.kesug.com](https://kastineaugak.kesug.com/).
 
